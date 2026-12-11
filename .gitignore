@@ -1,0 +1,13 @@
+# Python / IronPython build files
+*.pyc
+__pycache__/
+
+# Local AI assistant settings
+.claude/
+
+# Windows and editor files
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+.vscode/
